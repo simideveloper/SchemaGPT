@@ -13,7 +13,7 @@ This Application takes a set of SQL Queries , extracts the information of column
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/RitikaRege31/SQL_Query_Columns_Description_Generator
+   git clone https://github.com/simideveloper/SQL_Query_Columns_Description_Generator
  
 2. To run frontend React 
    ```bash 
@@ -34,4 +34,4 @@ This Application takes a set of SQL Queries , extracts the information of column
    python manage.py runserver
 
 # Contribution
-  Ritika Rege
+  Suman Meena
